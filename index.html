@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meridian USD — Simple, transparent and convenient local physical US Dollar buying and selling service in Datia, Madhya Pradesh." />
+  <title>Meridian USD | Buy &amp; Sell US Dollars in Datia</title>
+
+  <!-- Premium Typography: Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-ambient" aria-hidden="true">
+    <div class="ambient-orb orb-1"></div>
+    <div class="ambient-orb orb-2"></div>
+    <div class="bg-grid"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" data-route="home" aria-label="Meridian USD Home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="10" fill="url(#logoGrad)" />
+            <path d="M11 27V13L20 21L29 13V27" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M20 9V31" stroke="#A7F3D0" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2 3" />
+            <defs>
+              <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#10B981" />
+                <stop offset="1" stop-color="#047857" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Meridian USD</strong>
+          <small>Datia Currency Desk</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main Navigation">
+        <a href="#home" class="nav-link active" data-route="home">Home</a>
+        <a href="#buy" class="nav-link" data-route="buy">Buy USD</a>
+        <a href="#sell" class="nav-link" data-route="sell">Sell USD</a>
+        <a href="#customer-verify" class="nav-link" data-route="customer-verify">Customer Verify</a>
+        <a href="#verify-receipt" class="nav-link" data-route="verify-receipt">Verify Receipt</a>
+        <a href="#contact" class="nav-link" data-route="contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-outline-sm" id="openDemoConsoleBtn" title="Manage demo payments, customers, and receipts">
+          <i class="fa-solid fa-sliders"></i>
+          <span>Demo Console</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="mobile-drawer-inner">
+        <a href="#home" class="mobile-nav-link active" data-route="home"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="#buy" class="mobile-nav-link" data-route="buy"><i class="fa-solid fa-arrow-down-short-wide"></i> Buy USD</a>
+        <a href="#sell" class="mobile-nav-link" data-route="sell"><i class="fa-solid fa-arrow-up-short-wide"></i> Sell USD</a>
+        <a href="#customer-verify" class="mobile-nav-link" data-route="customer-verify"><i class="fa-solid fa-user-check"></i> Customer Verification (Demo)</a>
+        <a href="#verify-receipt" class="mobile-nav-link" data-route="verify-receipt"><i class="fa-solid fa-file-shield"></i> Verify Receipt</a>
+        <a href="#contact" class="mobile-nav-link" data-route="contact"><i class="fa-solid fa-headset"></i> Contact</a>
+        <button type="button" class="btn btn-outline-sm mobile-console-btn" id="mobileDemoConsoleBtn">
+          <i class="fa-solid fa-sliders"></i> Open Demo Operator Console
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Single-Page Views -->
+  <main class="main-content">
+
+    <!-- =========================================================
+         VIEW 1: HOMEPAGE
+         ========================================================= -->
+    <section class="page-view active" id="view-home" data-view="home">
+      <!-- Hero Section -->
+      <div class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy fade-in-up">
+            <div class="eyebrow-pill">
+              <span class="pulse-dot"></span>
+              <span>Physical US Dollar Notes Only &bull; Datia, Madhya Pradesh</span>
+            </div>
+
+            <h1 class="hero-title">Buy &amp; Sell US Dollars in Datia</h1>
+
+            <p class="hero-subtitle">
+              Simple, transparent and convenient local dollar exchange service.
+            </p>
+
+            <div class="hero-cta-group">
+              <button type="button" class="btn btn-primary btn-lg" data-route="buy">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                <span>BUY USD</span>
+              </button>
+              <button type="button" class="btn btn-secondary btn-lg" data-route="sell">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+                <span>SELL USD</span>
+              </button>
+            </div>
+
+            <div class="hero-metrics">
+              <div class="metric-item">
+                <i class="fa-solid fa-note-sticky"></i>
+                <div>
+                  <strong>100% Physical Notes</strong>
+                  <span>Genuine USD banknotes inspected in person</span>
+                </div>
+              </div>
+              <div class="metric-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <strong>Local Datia Service</strong>
+                  <span>Scheduled face-to-face appointments</span>
+                </div>
+              </div>
+              <div class="metric-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div>
+                  <strong>Clear Pricing</strong>
+                  <span>Agreed rate upfront before meeting</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual fade-in-up delay-1">
+            <div class="hero-image-card">
+              <img
+                src="https://images.unsplash.com/photo-1580519542036-c47de6196ba5?auto=format&fit=crop&w=1200&q=80"
+                alt="Crisp physical United States Dollar banknotes"
+                class="hero-img"
+                onerror="this.style.display='none'"
+              />
+              <div class="hero-img-overlay"></div>
+
+              <div class="floating-card top-card">
+                <div class="fc-icon"><i class="fa-solid fa-dollar-sign"></i></div>
+                <div>
+                  <span class="fc-label">Service Scope</span>
+                  <strong class="fc-value">Physical USD Cash Notes</strong>
+                </div>
+              </div>
+
+              <div class="floating-card bottom-card">
+                <div class="fc-row">
+                  <span class="fc-badge">DATIA LOCAL DESK</span>
+                  <span class="fc-status"><i class="fa-solid fa-circle"></i> Accepting Requests</span>
+                </div>
+                <p class="fc-note">Submit a Buy or Sell request online, confirm live rate on WhatsApp, and exchange physical USD notes safely in Datia.</p>
+                <div class="fc-quick-links">
+                  <button type="button" class="mini-link" data-route="customer-verify">
+                    <i class="fa-solid fa-user-check"></i> Customer Verify
+                  </button>
+                  <button type="button" class="mini-link" data-route="verify-receipt">
+                    <i class="fa-solid fa-qrcode"></i> Verify Receipt
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- About Our Service -->
+      <div class="section-block" id="about-section">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-media-card">
+              <img
+                src="https://images.unsplash.com/photo-1621981386829-9b458a2cddde?auto=format&fit=crop&w=1000&q=80"
+                alt="United States currency notes arranged neatly"
+                class="about-img"
+                onerror="this.style.display='none'"
+              />
+              <div class="about-media-caption">
+                <i class="fa-solid fa-building-columns"></i>
+                <span>Dedicated exclusively to physical US Dollar currency notes</span>
+              </div>
+            </div>
+
+            <div class="about-content">
+              <span class="section-tag">ABOUT OUR SERVICE</span>
+              <h2 class="section-title">Focused Local US Dollar Exchange for Datia</h2>
+              <p class="section-desc">
+                Meridian USD provides a straightforward, appointment-based service for residents, travelers, students, and families in Datia, Madhya Pradesh who need to buy or sell physical United States Dollar banknotes.
+              </p>
+              <p class="section-desc">
+                We deal exclusively in physical US Dollar cash notes. We do not offer digital tokens, trading schemes, or investment products—our entire focus is making local USD cash exchange clear, punctual, and convenient.
+              </p>
+
+              <div class="about-checklist">
+                <div class="check-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Direct request submission with fast WhatsApp rate confirmation</span>
+                </div>
+                <div class="check-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Clean, genuine physical US Dollar currency notes verified on the spot</span>
+                </div>
+                <div class="check-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>No hidden service charges—final INR amount confirmed before you meet</span>
+                </div>
+                <div class="check-item">
+                  <i class="fa-solid fa-circle-check"></i>
+                  <span>Downloadable transaction receipts for completed demo records</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- How It Works -->
+      <div class="section-block section-alt">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">SIMPLE 4-STEP PROCESS</span>
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-desc max-w-md">
+              From submitting your request to exchanging physical USD notes in person, every step is transparent.
+            </p>
+          </div>
+
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-num">01</div>
+              <div class="step-icon"><i class="fa-solid fa-file-pen"></i></div>
+              <h3>Submit Request</h3>
+              <p>Choose Buy USD or Sell USD, enter your required amount and preferred meeting date, and receive an instant reference ID.</p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-num">02</div>
+              <div class="step-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <h3>Confirm Rate &amp; Time</h3>
+              <p>Connect with our Datia desk on WhatsApp to confirm the day's physical note exchange rate and finalize the appointment slot.</p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-num">03</div>
+              <div class="step-icon"><i class="fa-solid fa-handshake"></i></div>
+              <h3>In-Person Exchange</h3>
+              <p>Meet locally in Datia at the scheduled time, inspect the physical US Dollar notes together, and complete the exchange smoothly.</p>
+            </article>
+
+            <article class="step-card">
+              <div class="step-num">04</div>
+              <div class="step-icon"><i class="fa-solid fa-receipt"></i></div>
+              <h3>Receipt Issued</h3>
+              <p>Once payment is completed and marked paid, access your downloadable PDF receipt and QR code reference.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Why Choose Us -->
+      <div class="section-block">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">WHY CHOOSE US</span>
+            <h2 class="section-title">Built for Clarity, Speed &amp; Local Convenience</h2>
+            <p class="section-desc max-w-md">
+              Skip out-of-city travel and confusing intermediaries when exchanging physical US Dollars in Datia.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+              <h3>Transparent Local Quotes</h3>
+              <p>You know the exact INR-to-USD rate and payable amount before confirming your appointment—no last-minute deductions.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-magnifying-glass-dollar"></i></div>
+              <h3>Carefully Checked Notes</h3>
+              <p>Every physical US Dollar bill is inspected for condition and authenticity during the face-to-face handover.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-clock"></i></div>
+              <h3>Appointment Efficiency</h3>
+              <p>Pre-booking via our online form ensures the requested cash denomination is prepared ahead of your visit.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+              <h3>Dedicated to Datia</h3>
+              <p>Convenient local service across Datia, Madhya Pradesh without needing to travel to nearby metro hubs.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-file-pdf"></i></div>
+              <h3>Structured Documentation</h3>
+              <p>Completed transactions support clear itemized receipts with downloadable PDF formatting and QR references.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon"><i class="fa-solid fa-comments"></i></div>
+              <h3>Direct WhatsApp Support</h3>
+              <p>Reach the desk directly on WhatsApp for quick availability checks, note condition queries, or rescheduling.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Frequently Asked Questions -->
+      <div class="section-block section-alt">
+        <div class="container">
+          <div class="section-header text-center">
+            <span class="section-tag">FAQ</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-desc max-w-md">
+              Common questions about buying and selling physical US Dollar banknotes in Datia.
+            </p>
+          </div>
+
+          <div class="faq-list" id="faqList">
+            <div class="faq-item active">
+              <button type="button" class="faq-question" aria-expanded="true">
+                <span>Do you only deal in physical US Dollar notes?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Yes. Our service is strictly limited to buying and selling physical US Dollar currency notes in person. We do not deal in digital currencies, trading accounts, or investment products.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>How do I confirm the exchange rate before meeting?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer">
+                <p>After submitting the Buy USD or Sell USD request form, you will receive a unique request reference number. Simply message us on WhatsApp with that reference to receive the live rate quote before confirming your meeting time.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>Where does the exchange take place?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer">
+                <p>All exchanges are conducted by scheduled face-to-face appointment within Datia, Madhya Pradesh. Exact appointment details are shared directly after your request is confirmed.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>Does submitting a Buy or Sell form automatically mark my transaction as paid?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer">
+                <p>No. Submitting a form creates an initial inquiry request only. Transactions are only completed after the physical handover and payment are finalized in person.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-question" aria-expanded="false">
+                <span>What condition should US Dollar notes be in when selling?</span>
+                <i class="fa-solid fa-chevron-down"></i>
+              </button>
+              <div class="faq-answer">
+                <p>Physical US Dollar bills should be genuine, untorn, clean, and free of heavy ink markings or tape damage. Modern series notes are preferred for quick inspection.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Home Contact Strip -->
+      <div class="section-block">
+        <div class="container">
+          <div class="contact-banner-card">
+            <div class="contact-banner-copy">
+              <span class="section-tag">DIRECT SUPPORT</span>
+              <h2>Need to Exchange Physical USD in Datia?</h2>
+              <p>Message us directly on WhatsApp or visit our Contact page for business hours and service area details.</p>
+              <div class="banner-meta">
+                <span><i class="fa-solid fa-phone"></i> +91 94798 04077</span>
+                <span><i class="fa-solid fa-location-dot"></i> Datia, Madhya Pradesh</span>
+              </div>
+            </div>
+            <div class="contact-banner-actions">
+              <a href="#" class="btn btn-whatsapp btn-lg js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>Chat on WhatsApp</span>
+              </a>
+              <button type="button" class="btn btn-outline-light btn-lg" data-route="contact">
+                <i class="fa-solid fa-address-book"></i>
+                <span>Full Contact Info</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 2: BUY USD PAGE
+         ========================================================= -->
+    <section class="page-view" id="view-buy" data-view="buy">
+      <div class="container page-container">
+        <div class="page-header">
+          <span class="section-tag">PHYSICAL USD PURCHASE</span>
+          <h1 class="page-title">Buy US Dollars in Datia</h1>
+          <p class="page-subtitle">
+            Submit your physical USD note requirement below. Submitting this request creates an inquiry only—final rate and payment happen after confirmation.
+          </p>
+        </div>
+
+        <div class="split-layout">
+          <!-- Buy Form Card -->
+          <div class="glass-card form-card">
+            <form id="buyUsdForm" novalidate>
+              <!-- Web3Forms Spam Protection Honeypot -->
+              <input type="checkbox" name="botcheck" class="hidden-honeypot" tabindex="-1" autocomplete="off" />
+
+              <div class="form-grid">
+                <div class="form-group full-width">
+                  <label for="buyFullName">Full Name <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="buyFullName" name="full_name" placeholder="Enter your full name" required />
+                  </div>
+                  <span class="field-error" id="err-buyFullName"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="buyMobile">Mobile Number <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <input type="tel" id="buyMobile" name="mobile_number" placeholder="10-digit mobile number" maxlength="15" required />
+                  </div>
+                  <span class="field-error" id="err-buyMobile"></span>
+                </div>
+
+                <div class="form-group">
+                  <div class="label-row">
+                    <label for="buyWhatsapp">WhatsApp Number <span class="req">*</span></label>
+                    <label class="inline-check">
+                      <input type="checkbox" id="buySameAsMobile" />
+                      <span>Same as mobile</span>
+                    </label>
+                  </div>
+                  <div class="input-wrap">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <input type="tel" id="buyWhatsapp" name="whatsapp_number" placeholder="10-digit WhatsApp number" maxlength="15" required />
+                  </div>
+                  <span class="field-error" id="err-buyWhatsapp"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="buyDob">Date of Birth <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-cake-candles"></i>
+                    <input type="date" id="buyDob" name="date_of_birth" required />
+                  </div>
+                  <span class="field-error" id="err-buyDob"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="buyAmount">USD Amount Required ($) <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-dollar-sign"></i>
+                    <input type="number" id="buyAmount" name="usd_amount_required" placeholder="e.g., 500" min="10" max="50000" step="1" required />
+                  </div>
+                  <span class="field-error" id="err-buyAmount"></span>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="buyMeetingDate">Preferred Meeting Date <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <input type="date" id="buyMeetingDate" name="preferred_meeting_date" required />
+                  </div>
+                  <span class="field-error" id="err-buyMeetingDate"></span>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="buyMessage">Additional Message (Optional)</label>
+                  <div class="input-wrap textarea-wrap">
+                    <textarea id="buyMessage" name="additional_message" rows="3" placeholder="Preferred denominations (e.g., $100 bills), preferred meeting time in Datia, or any questions..."></textarea>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-alert hidden" id="buyFormAlert" role="alert"></div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg" id="buySubmitBtn">
+                <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> SUBMIT BUY REQUEST</span>
+                <span class="btn-loader hidden"><i class="fa-solid fa-circle-notch fa-spin"></i> Submitting Request...</span>
+              </button>
+            </form>
+
+            <!-- Success Confirmation State -->
+            <div class="confirmation-box hidden" id="buyConfirmation">
+              <div class="confirm-icon"><i class="fa-solid fa-circle-check"></i></div>
+              <h2>Buy Request Submitted</h2>
+              <p class="confirm-lead">Your physical USD purchase request has been recorded with status <strong>PENDING</strong>.</p>
+
+              <div class="ref-highlight">
+                <span>Request Reference Number</span>
+                <strong id="buyRefDisplay">BUY-DAT-0000</strong>
+              </div>
+
+              <div class="confirm-summary" id="buySummaryDetails"></div>
+
+              <div class="demo-mode-notice hidden" id="buyDemoNotice">
+                <i class="fa-solid fa-circle-info"></i>
+                <span><strong>Local Demo Mode:</strong> Replace <code>YOUR_ACCESS_KEY</code> in <code>script.js</code> with your Web3Forms key to deliver live emails. Request was saved locally as <strong>PENDING</strong> (not paid).</span>
+              </div>
+
+              <div class="confirm-actions">
+                <a href="#" id="buyConfirmWhatsapp" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <span>Confirm Rate on WhatsApp</span>
+                </a>
+                <button type="button" class="btn btn-outline-light" id="buyResetBtn">
+                  <i class="fa-solid fa-plus"></i> New Buy Request
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Info Sidebar -->
+          <aside class="info-sidebar">
+            <div class="glass-card side-card">
+              <h3><i class="fa-solid fa-circle-info text-emerald"></i> Before You Buy USD</h3>
+              <ul class="side-list">
+                <li><i class="fa-solid fa-check"></i> Physical US Dollar banknotes only (no digital transfers or crypto).</li>
+                <li><i class="fa-solid fa-check"></i> Exchange rates vary daily; exact INR total is confirmed via WhatsApp.</li>
+                <li><i class="fa-solid fa-check"></i> Submitting this form does not trigger payment or issue a paid receipt.</li>
+                <li><i class="fa-solid fa-check"></i> Meet in Datia at your confirmed time to inspect notes before settling.</li>
+              </ul>
+            </div>
+
+            <div class="glass-card side-card whatsapp-side-card">
+              <div class="wa-badge"><i class="fa-brands fa-whatsapp"></i> Quick Inquiry</div>
+              <h3>Prefer Checking Availability First?</h3>
+              <p>Message our Datia desk directly on WhatsApp to ask about today's USD note stock and rate.</p>
+              <a href="#" class="btn btn-whatsapp btn-block js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>WhatsApp +91 94798 04077</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 3: SELL USD PAGE
+         ========================================================= -->
+    <section class="page-view" id="view-sell" data-view="sell">
+      <div class="container page-container">
+        <div class="page-header">
+          <span class="section-tag">PHYSICAL USD SALE</span>
+          <h1 class="page-title">Sell US Dollars in Datia</h1>
+          <p class="page-subtitle">
+            Have physical US Dollar notes to convert into INR? Send your details below to receive a local quote and schedule a Datia appointment.
+          </p>
+        </div>
+
+        <div class="split-layout">
+          <!-- Sell Form Card -->
+          <div class="glass-card form-card">
+            <form id="sellUsdForm" novalidate>
+              <!-- Web3Forms Spam Protection Honeypot -->
+              <input type="checkbox" name="botcheck" class="hidden-honeypot" tabindex="-1" autocomplete="off" />
+
+              <div class="form-grid">
+                <div class="form-group full-width">
+                  <label for="sellFullName">Full Name <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="sellFullName" name="full_name" placeholder="Enter your full name" required />
+                  </div>
+                  <span class="field-error" id="err-sellFullName"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="sellMobile">Mobile Number <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-mobile-screen"></i>
+                    <input type="tel" id="sellMobile" name="mobile_number" placeholder="10-digit mobile number" maxlength="15" required />
+                  </div>
+                  <span class="field-error" id="err-sellMobile"></span>
+                </div>
+
+                <div class="form-group">
+                  <div class="label-row">
+                    <label for="sellWhatsapp">WhatsApp Number <span class="req">*</span></label>
+                    <label class="inline-check">
+                      <input type="checkbox" id="sellSameAsMobile" />
+                      <span>Same as mobile</span>
+                    </label>
+                  </div>
+                  <div class="input-wrap">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <input type="tel" id="sellWhatsapp" name="whatsapp_number" placeholder="10-digit WhatsApp number" maxlength="15" required />
+                  </div>
+                  <span class="field-error" id="err-sellWhatsapp"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="sellAmount">USD Amount Available ($) <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-dollar-sign"></i>
+                    <input type="number" id="sellAmount" name="usd_amount_available" placeholder="e.g., 300" min="10" max="50000" step="1" required />
+                  </div>
+                  <span class="field-error" id="err-sellAmount"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="sellMeetingDate">Preferred Meeting Date <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <input type="date" id="sellMeetingDate" name="preferred_meeting_date" required />
+                  </div>
+                  <span class="field-error" id="err-sellMeetingDate"></span>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="sellMessage">Additional Message (Optional)</label>
+                  <div class="input-wrap textarea-wrap">
+                    <textarea id="sellMessage" name="additional_message" rows="3" placeholder="Mention bill denominations ($100, $50, $20), note condition, or preferred meeting time..."></textarea>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-alert hidden" id="sellFormAlert" role="alert"></div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg" id="sellSubmitBtn">
+                <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> SUBMIT SELL REQUEST</span>
+                <span class="btn-loader hidden"><i class="fa-solid fa-circle-notch fa-spin"></i> Submitting Request...</span>
+              </button>
+            </form>
+
+            <!-- Success Confirmation State -->
+            <div class="confirmation-box hidden" id="sellConfirmation">
+              <div class="confirm-icon"><i class="fa-solid fa-circle-check"></i></div>
+              <h2>Sell Request Submitted</h2>
+              <p class="confirm-lead">Your physical USD sell request has been recorded with status <strong>PENDING</strong>.</p>
+
+              <div class="ref-highlight">
+                <span>Unique Request ID</span>
+                <strong id="sellRefDisplay">SELL-DAT-0000</strong>
+              </div>
+
+              <div class="confirm-summary" id="sellSummaryDetails"></div>
+
+              <div class="demo-mode-notice hidden" id="sellDemoNotice">
+                <i class="fa-solid fa-circle-info"></i>
+                <span><strong>Local Demo Mode:</strong> Replace <code>YOUR_ACCESS_KEY</code> in <code>script.js</code> with your Web3Forms key to deliver live emails. Request was saved locally as <strong>PENDING</strong> (not paid).</span>
+              </div>
+
+              <div class="confirm-actions">
+                <a href="#" id="sellConfirmWhatsapp" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <span>Send Request on WhatsApp</span>
+                </a>
+                <button type="button" class="btn btn-outline-light" id="sellResetBtn">
+                  <i class="fa-solid fa-plus"></i> New Sell Request
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Info Sidebar -->
+          <aside class="info-sidebar">
+            <div class="glass-card side-card">
+              <h3><i class="fa-solid fa-money-check-dollar text-emerald"></i> Note Condition Guidelines</h3>
+              <ul class="side-list">
+                <li><i class="fa-solid fa-check"></i> Physical US Dollar banknotes only—must be genuine and intact.</li>
+                <li><i class="fa-solid fa-check"></i> Crisp, untorn notes without stamps, heavy writing, or adhesive tape.</li>
+                <li><i class="fa-solid fa-check"></i> Rate quote is locked on WhatsApp prior to your Datia appointment.</li>
+                <li><i class="fa-solid fa-check"></i> Receipts are issued only after in-person inspection and payment completion.</li>
+              </ul>
+            </div>
+
+            <div class="glass-card side-card whatsapp-side-card">
+              <div class="wa-badge"><i class="fa-brands fa-whatsapp"></i> Direct Desk</div>
+              <h3>Need Today's Buy-Back Rate?</h3>
+              <p>Message us on WhatsApp with the USD amount you plan to sell for an instant quote.</p>
+              <a href="#" class="btn btn-whatsapp btn-block js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span>WhatsApp +91 94798 04077</span>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 4: CUSTOMER VERIFICATION PAGE (DEMO ONLY)
+         ========================================================= -->
+    <section class="page-view" id="view-customer-verify" data-view="customer-verify">
+      <div class="container page-container">
+        <div class="page-header">
+          <span class="section-tag demo-tag"><i class="fa-solid fa-flask"></i> DEMO PROTOTYPE INTERFACE</span>
+          <h1 class="page-title">Customer Verification</h1>
+          <p class="page-subtitle">
+            Look up fictional demonstration customer records stored locally in your browser.
+          </p>
+        </div>
+
+        <!-- Explicit Demo Transparency Banner -->
+        <div class="prototype-disclaimer-bar">
+          <i class="fa-solid fa-triangle-exclamation"></i>
+          <div>
+            <strong>DEMO VERIFICATION ONLY:</strong> This interface uses fictional sample data stored in browser <code>localStorage</code> for frontend testing. It does <strong>not</strong> perform real identity verification and never collects or verifies government ID numbers.
+          </div>
+        </div>
+
+        <div class="split-layout">
+          <div class="glass-card form-card">
+            <div class="card-top-bar">
+              <h3><i class="fa-solid fa-user-shield text-emerald"></i> Enter Demo Customer Details</h3>
+              <button type="button" class="btn btn-ghost-sm" id="fillDemoCustomerBtn">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Fill Test Record
+              </button>
+            </div>
+
+            <form id="customerVerifyForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group full-width">
+                  <label for="verifyCustName">Customer Name <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="verifyCustName" placeholder="e.g., Demo Customer One" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="verifyCustCode">Verification Code <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-key"></i>
+                    <input type="text" id="verifyCustCode" class="mono-input" placeholder="e.g., 12345678" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="verifyCustDob">Date of Birth (DD/MM/YYYY) <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <i class="fa-solid fa-calendar"></i>
+                    <input type="text" id="verifyCustDob" class="mono-input" placeholder="18/07/2005" maxlength="10" required />
+                  </div>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg">
+                <i class="fa-solid fa-magnifying-glass"></i> VERIFY DEMO RECORD
+              </button>
+            </form>
+
+            <!-- Verification Error State -->
+            <div class="verify-error-box hidden" id="custVerifyError" role="alert">
+              <i class="fa-solid fa-circle-xmark"></i>
+              <span>Verification details not found. Please check your information.</span>
+            </div>
+
+            <!-- Verification Success Result -->
+            <div class="verify-result-card hidden" id="custVerifyResult">
+              <div class="vr-header">
+                <div>
+                  <span class="vr-eyebrow">FICTIONAL TEST RECORD MATCHED</span>
+                  <h3 id="resCustName">Demo Customer One</h3>
+                </div>
+                <span class="status-pill status-verified" id="resCustStatus">DEMO VERIFIED</span>
+              </div>
+
+              <div class="vr-grid">
+                <div class="vr-item">
+                  <span>Customer Reference ID</span>
+                  <strong class="mono-text" id="resCustRefId">—</strong>
+                </div>
+                <div class="vr-item">
+                  <span>Date of Birth</span>
+                  <strong class="mono-text" id="resCustDob">—</strong>
+                </div>
+                <div class="vr-item">
+                  <span>Verification Status</span>
+                  <strong id="resCustVerStatus">DEMO VERIFIED</strong>
+                </div>
+                <div class="vr-item">
+                  <span>Transaction Status</span>
+                  <strong id="resCustTxnStatus">—</strong>
+                </div>
+                <div class="vr-item full-span">
+                  <span>Transaction Reference</span>
+                  <strong class="mono-text" id="resCustTxnRef">—</strong>
+                </div>
+              </div>
+
+              <div class="vr-actions" id="resCustActions"></div>
+            </div>
+          </div>
+
+          <!-- Demo Reference Sidebar -->
+          <aside class="info-sidebar">
+            <div class="glass-card side-card">
+              <h3><i class="fa-solid fa-vial text-emerald"></i> Test Credentials</h3>
+              <p class="side-muted">Use the primary demo record below or add additional fictional records inside the Demo Console:</p>
+              <div class="test-cred-box">
+                <div><span>Name:</span> <strong>Demo Customer One</strong></div>
+                <div><span>Code:</span> <strong class="mono-text">12345678</strong></div>
+                <div><span>DOB:</span> <strong class="mono-text">18/07/2005</strong></div>
+              </div>
+
+              <div class="demo-directory">
+                <h4>Available Demo Records</h4>
+                <div id="demoCustomerList" class="mini-record-list"></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 5: RECEIPT VERIFICATION PAGE
+         ========================================================= -->
+    <section class="page-view" id="view-verify-receipt" data-view="verify-receipt">
+      <div class="container page-container">
+        <div class="page-header">
+          <span class="section-tag">DEMO RECEIPT LOOKUP</span>
+          <h1 class="page-title">Verify Transaction Receipt</h1>
+          <p class="page-subtitle">
+            Enter a demo Receipt Number or Receipt Verification Code to check its locally stored status.
+          </p>
+        </div>
+
+        <div class="prototype-disclaimer-bar">
+          <i class="fa-solid fa-circle-info"></i>
+          <div>
+            <strong>PROTOTYPE NOTICE:</strong> Receipt records are maintained locally in browser <code>localStorage</code> for demonstration and are not independently authenticated by a central server.
+          </div>
+        </div>
+
+        <div class="verify-receipt-wrapper">
+          <div class="glass-card search-card">
+            <form id="receiptVerifyForm" class="search-bar-form" novalidate>
+              <div class="input-wrap search-input-wrap">
+                <i class="fa-solid fa-qrcode"></i>
+                <input
+                  type="text"
+                  id="receiptSearchInput"
+                  class="mono-input"
+                  placeholder="Enter Receipt Number (e.g., REC-DAT-2026-001) or Code (e.g., VER-8841-DEMO)"
+                  required
+                />
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg">
+                <i class="fa-solid fa-shield-check"></i> Check Receipt
+              </button>
+            </form>
+
+            <div class="quick-test-chips">
+              <span>Quick Demo Tests:</span>
+              <button type="button" class="chip-btn" data-test-receipt="REC-DAT-2026-001">REC-DAT-2026-001 (Demo Verified)</button>
+              <button type="button" class="chip-btn" data-test-receipt="REC-DAT-2026-002">REC-DAT-2026-002 (Pending)</button>
+              <button type="button" class="chip-btn" data-test-receipt="REC-DAT-2026-003">REC-DAT-2026-003 (Revoked)</button>
+              <button type="button" class="chip-btn" data-test-receipt="REC-INVALID-999">REC-INVALID-999 (Invalid)</button>
+            </div>
+          </div>
+
+          <!-- Dynamic Verification Output -->
+          <div id="receiptVerifyOutput" class="hidden"></div>
+
+          <!-- Support Strip on Receipt Verification Page -->
+          <div class="glass-card verify-support-strip">
+            <div>
+              <h4>Have a question about a receipt or transaction?</h4>
+              <p>Contact our Datia exchange desk directly on WhatsApp for assistance.</p>
+            </div>
+            <a href="#" class="btn btn-whatsapp js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>WhatsApp Support</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 6: FULL TRANSACTION RECEIPT VIEWER
+         ========================================================= -->
+    <section class="page-view" id="view-receipt" data-view="receipt">
+      <div class="container page-container">
+        <div class="receipt-toolbar">
+          <button type="button" class="btn btn-outline-light" data-route="verify-receipt">
+            <i class="fa-solid fa-arrow-left"></i> Back to Verification
+          </button>
+          <div class="receipt-toolbar-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="downloadReceiptPdfBtn">
+              <i class="fa-solid fa-file-arrow-down"></i> DOWNLOAD RECEIPT PDF
+            </button>
+          </div>
+        </div>
+
+        <!-- Professional Business Receipt Sheet -->
+        <div class="receipt-sheet-container" id="receiptSheetContainer">
+          <div class="receipt-document" id="receiptDocument">
+            <!-- Top Brand Header -->
+            <div class="rec-doc-header">
+              <div class="rec-brand">
+                <div class="rec-logo-svg">
+                  <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="10" fill="#10B981" />
+                    <path d="M11 27V13L20 21L29 13V27" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                    <path d="M20 9V31" stroke="#D1FAE5" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2 3" />
+                  </svg>
+                </div>
+                <div>
+                  <h2>Meridian USD</h2>
+                  <p>Physical US Dollar Exchange Desk &bull; Datia, Madhya Pradesh</p>
+                </div>
+              </div>
+              <div class="rec-doc-title">
+                <span class="rec-demo-stamp">DEMO TRANSACTION RECEIPT</span>
+                <strong class="mono-text" id="recDocNumber">REC-DAT-2026-001</strong>
+              </div>
+            </div>
+
+            <div class="rec-accent-bar"></div>
+
+            <!-- Metadata Grid -->
+            <div class="rec-meta-grid">
+              <div class="rec-meta-group">
+                <h4>Customer Details</h4>
+                <div class="rec-kv"><span>Customer Name</span><strong id="recCustName">—</strong></div>
+                <div class="rec-kv"><span>Mobile (Masked)</span><strong class="mono-text" id="recCustMobile">—</strong></div>
+                <div class="rec-kv"><span>Transaction Date</span><strong id="recDate">—</strong></div>
+              </div>
+
+              <div class="rec-meta-group">
+                <h4>Transaction Identifiers</h4>
+                <div class="rec-kv"><span>Transaction Type</span><strong id="recType">—</strong></div>
+                <div class="rec-kv"><span>Transaction Ref ID</span><strong class="mono-text" id="recTxnRef">—</strong></div>
+                <div class="rec-kv"><span>Payment Status</span><strong id="recPayStatus">—</strong></div>
+              </div>
+            </div>
+
+            <!-- Financial Summary Table -->
+            <div class="rec-finance-box">
+              <div class="rec-fin-row">
+                <span>Physical Currency Amount (USD)</span>
+                <strong class="mono-text" id="recUsdAmount">$0.00 USD</strong>
+              </div>
+              <div class="rec-fin-row">
+                <span>Agreed Exchange Rate</span>
+                <strong class="mono-text" id="recRate">1 USD = ₹0.00 INR</strong>
+              </div>
+              <div class="rec-fin-row rec-fin-total">
+                <span>Total Settlement Amount (INR)</span>
+                <strong class="mono-text" id="recInrAmount">₹0.00 INR</strong>
+              </div>
+            </div>
+
+            <!-- Verification & QR Code Footer -->
+            <div class="rec-verify-footer">
+              <div class="rec-verify-info">
+                <span class="rec-ver-label">RECEIPT VERIFICATION CODE</span>
+                <strong class="mono-text rec-ver-code" id="recVerCode">VER-0000-DEMO</strong>
+                <div class="rec-status-line">
+                  <span>Status:</span>
+                  <span class="rec-status-tag" id="recStatusTag">DEMO VERIFIED</span>
+                </div>
+                <p class="rec-qr-hint">Scan the QR code to open the local receipt verification lookup for this demo record.</p>
+              </div>
+              <div class="rec-qr-box">
+                <div id="receiptQrCode"></div>
+                <span>Scan to Verify</span>
+              </div>
+            </div>
+
+            <div class="rec-legal-footer">
+              <strong>FRONTEND PROTOTYPE DISCLAIMER:</strong> This document is generated locally in the browser for demonstration purposes only. It is not an independently authenticated payment confirmation or legal tax invoice. Service scope: Physical US Dollar notes only. Contact: +91 94798 04077 (Datia, MP).
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         VIEW 7: CONTACT PAGE
+         ========================================================= -->
+    <section class="page-view" id="view-contact" data-view="contact">
+      <div class="container page-container">
+        <div class="page-header">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h1 class="page-title">Contact Meridian USD — Datia</h1>
+          <p class="page-subtitle">
+            Reach out on WhatsApp or phone for physical USD availability, live exchange rate quotes, and appointment scheduling in Datia.
+          </p>
+        </div>
+
+        <div class="contact-cards-grid">
+          <div class="glass-card contact-info-card">
+            <div class="contact-icon wa-bg"><i class="fa-brands fa-whatsapp"></i></div>
+            <h3>WhatsApp Desk</h3>
+            <p class="contact-highlight mono-text">+91 94798 04077</p>
+            <p class="contact-desc">Fastest way to check today's Buy &amp; Sell USD physical note rates and confirm meeting slots.</p>
+            <a href="#" class="btn btn-whatsapp btn-block js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-whatsapp"></i> Message on WhatsApp
+            </a>
+          </div>
+
+          <div class="glass-card contact-info-card">
+            <div class="contact-icon"><i class="fa-solid fa-phone-volume"></i></div>
+            <h3>Phone Contact</h3>
+            <p class="contact-highlight mono-text">+91 94798 04077</p>
+            <p class="contact-desc">Speak directly regarding scheduled physical US Dollar exchanges in Datia.</p>
+            <a href="tel:+919479804077" class="btn btn-outline-light btn-block">
+              <i class="fa-solid fa-phone"></i> Call +91 94798 04077
+            </a>
+          </div>
+
+          <div class="glass-card contact-info-card">
+            <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+            <h3>Business Hours</h3>
+            <ul class="hours-list">
+              <li><span>Monday – Saturday</span><strong>10:00 AM – 7:00 PM</strong></li>
+              <li><span>Sunday</span><strong>By Prior Appointment</strong></li>
+              <li><span>Public Holidays</span><strong>Confirm via WhatsApp</strong></li>
+            </ul>
+            <p class="contact-footnote">* Placeholder hours — update to match your exact local schedule.</p>
+          </div>
+
+          <div class="glass-card contact-info-card">
+            <div class="contact-icon"><i class="fa-solid fa-map-pin"></i></div>
+            <h3>Datia Service Area</h3>
+            <p class="contact-highlight">Datia, Madhya Pradesh</p>
+            <p class="contact-desc">Serving Datia City Center, Civil Lines, Station Road, and surrounding areas in Datia District via pre-booked face-to-face appointments.</p>
+            <div class="service-scope-pill">
+              <i class="fa-solid fa-money-bill-1-wave"></i> Physical USD Notes Only
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo footer-logo">
+            <span class="logo-mark small-mark">
+              <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="40" height="40" rx="10" fill="#10B981" />
+                <path d="M11 27V13L20 21L29 13V27" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <strong>Meridian USD</strong>
+              <small>Datia, Madhya Pradesh</small>
+            </span>
+          </div>
+          <p class="footer-about">
+            Local physical US Dollar buying and selling exchange desk serving Datia. Strictly physical USD banknotes—no cryptocurrency, trading, or investment services.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#home" data-route="home">Home</a>
+          <a href="#buy" data-route="buy">Buy USD</a>
+          <a href="#sell" data-route="sell">Sell USD</a>
+          <a href="#contact" data-route="contact">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Demo Verification</h4>
+          <a href="#customer-verify" data-route="customer-verify">Customer Verification (Demo)</a>
+          <a href="#verify-receipt" data-route="verify-receipt">Verify Receipt</a>
+          <a href="#" id="footerConsoleLink">Demo Operator Console</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Direct Desk</h4>
+          <p><i class="fa-brands fa-whatsapp text-emerald"></i> +91 94798 04077</p>
+          <p><i class="fa-solid fa-location-dot text-emerald"></i> Datia, Madhya Pradesh</p>
+          <a href="#" class="btn btn-whatsapp btn-sm js-whatsapp-link" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-whatsapp"></i> Chat Now
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear">2026</span> Meridian USD — Datia. Frontend prototype using browser localStorage for demo verification and receipt testing.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button (Every Page) -->
+  <a
+    href="#"
+    class="whatsapp-float js-whatsapp-link"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat on WhatsApp"
+    title="Enquire on WhatsApp (+91 94798 04077)"
+  >
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-float-label">WhatsApp Us</span>
+  </a>
+
+  <!-- Demo Operator Console Modal (Manual Payment Approval & Demo Data Manager) -->
+  <div class="modal-backdrop hidden" id="demoConsoleModal" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="section-tag demo-tag">LOCAL PROTOTYPE TOOL</span>
+          <h2 id="demoModalTitle">Demo Operator Console</h2>
+        </div>
+        <button type="button" class="modal-close-btn" id="closeDemoConsoleBtn" aria-label="Close Console">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="modal-notice">
+        <i class="fa-solid fa-shield-halved"></i>
+        <span>Submitted Buy/Sell requests stay <strong>PENDING</strong> until manually marked as paid here. All records persist in browser <code>localStorage</code> for demo testing only.</span>
+      </div>
+
+      <div class="modal-tabs">
+        <button type="button" class="modal-tab active" data-tab="requests">Pending Requests</button>
+        <button type="button" class="modal-tab" data-tab="receipts">Demo Receipts</button>
+        <button type="button" class="modal-tab" data-tab="customers">Add Demo Customer</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Tab 1: Pending Requests -->
+        <div class="modal-pane active" id="pane-requests">
+          <div id="consoleRequestsList" class="console-list"></div>
+        </div>
+
+        <!-- Tab 2: Manage Demo Receipts -->
+        <div class="modal-pane" id="pane-receipts">
+          <div id="consoleReceiptsList" class="console-list"></div>
+        </div>
+
+        <!-- Tab 3: Add Fictional Customer -->
+        <div class="modal-pane" id="pane-customers">
+          <form id="addDemoCustomerForm" class="console-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="newCustName">Fictional Customer Name *</label>
+                <input type="text" id="newCustName" placeholder="e.g., Demo Customer Four" required />
+              </div>
+              <div class="form-group">
+                <label for="newCustCode">Verification Code *</label>
+                <input type="text" id="newCustCode" class="mono-input" placeholder="e.g., 87654321" required />
+              </div>
+              <div class="form-group">
+                <label for="newCustDob">Date of Birth (DD/MM/YYYY) *</label>
+                <input type="text" id="newCustDob" class="mono-input" placeholder="25/11/1998" maxlength="10" required />
+              </div>
+              <div class="form-group">
+                <label for="newCustTxnStatus">Transaction Status *</label>
+                <select id="newCustTxnStatus">
+                  <option value="PAID (DEMO)">PAID (DEMO)</option>
+                  <option value="PENDING">PENDING</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary">
+              <i class="fa-solid fa-user-plus"></i> Save Fictional Demo Customer
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger-outline btn-sm" id="resetDemoDataBtn">
+          <i class="fa-solid fa-rotate-left"></i> Reset Default Demo Data
+        </button>
+        <button type="button" class="btn btn-outline-light btn-sm" id="doneDemoConsoleBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- CDN Libraries: jsPDF & QRCode.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- Main Application Script -->
+  <script src="script.js"></script>
+</body>
+</html>
